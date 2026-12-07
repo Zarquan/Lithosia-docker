@@ -208,7 +208,7 @@ repository keeps its own copies until the submodule work replaces them.
 | `agents/rules/` | yes | coding rules, duplicated in Acsala-agents, Calycopis-broker and Calycopis-openapi; removal pending |
 | `agents/git-identity.env` | yes | the identity used as the author of agent commits |
 | `agents/hooks/` | yes | versioned git hooks, currently the DCO guard |
-| `bin/` | yes | agent tooling: `agent-commit`, `setup-agent-git`, `gh`; removal pending |
+| `bin/` | yes | local build scripts: `build.sh`, `push.sh`|
 | `notes/` | yes | dated operational notes |
 | `docker/Dockerfile` | yes | container image: DSH, the web proxy plugin, `gh` |
 | `attic/sessions/` | **no** (`.gitignore`) | pre-transfer session directories, **not referenced by any tool** |
