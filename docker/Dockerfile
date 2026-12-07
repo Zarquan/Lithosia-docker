@@ -95,11 +95,18 @@ RUN dnf install -y \
     pnpm
 
 #
-# Install the GitHub CLI, which is in the Fedora repositories.
-# No extra repository configuration is needed.
+# Install the GitHub CLI from the Fedora repositories.
 # https://cli.github.com/
 RUN dnf install -y \
     gh
+
+#
+# Install the Pandoc document formatting tools.
+# https://pandoc.org/
+RUN dnf install -y \
+    pandoc-cli \
+    pandoc-pdf
+
 
 #
 # Mount the user's dsh config directory as a volume which means it
@@ -127,4 +134,8 @@ RUN chmod a+x /usr/local/bin/*.sh
 # mounted one the harness reads. The script is idempotent, so running it twice
 # is safe.
 RUN /usr/local/bin/init-dsh.sh
+
+    
+
+
 
